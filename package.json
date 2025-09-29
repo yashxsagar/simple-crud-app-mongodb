@@ -1,0 +1,21 @@
+{
+  "name": "mongodbtutorial",
+  "version": "1.0.0",
+  "description": "MongoDB Tutorial w. Node, Express.js and Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "type": "module",
+  "author": "Yash Sagar Santani",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.18.2",
+    "nodemon": "^3.1.10"
+  }
+}
